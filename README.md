@@ -18,5 +18,5 @@ SBP/                                # Root directory
 
 1. Clone or extract this repository into `SBP/Service/SbieSE/`.
 2. Place `7z.exe` and `7z.dll` into `SBP/Service/`.
-3. Place the Sandboxie installer into `SBP/Service/Install/` (or install Sandboxie directly into `SBP/Service/Sandboxie/`).
+3. Place the Sandboxie installer into `SBP/Service/Install/`.
 4. Ensure `SANDBOX/` and `BackupINI/` directories exist (or allow the application to create them on first launch).
